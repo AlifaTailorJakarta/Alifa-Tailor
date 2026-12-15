@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alifa Tailor - Jahitan dengan Sentuhan Personal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Georgia:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Sticky Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo-area">
+                <div class="logo-icon">
+                    <img src="Logo%20Alifa%20Tailor.png" alt="Logo Alifa Tailor">
+                </div>
+                <div class="logo-text">
+                    <h1>ALIFA TAILOR</h1>
+                    <span>Sentuhan Personal</span>
+                </div>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">☰</button>
+            <ul id="navMenu">
+                <li><a href="#beranda" class="nav-link">Beranda</a></li>
+                <li><a href="#layanan" class="nav-link">Layanan</a></li>
+                <li><a href="#galeri" class="nav-link">Hasil Jahitan</a></li>
+                <li><a href="#tentang" class="nav-link">Tentang Kami</a></li>
+                <li><a href="#kontak" class="cta-header">Konsultasi Sekarang</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="hero">
+        <div class="hero-content">
+            <h2>Jahitan yang Pas, untuk Gaya Anda.</h2>
+            <p>Wujudkan pakaian sesuai kebutuhan dan preferensi Anda melalui layanan penjahitan yang mengutamakan detail dan kenyamanan.</p>
+            <a href="#kontak" class="cta-header hero-cta">Konsultasi Sekarang</a>
+            
+            <div class="badges">
+                <div class="badge-item">
+                    <strong>Personal</strong>
+                    <span>Sesuai Kebutuhan</span>
+                </div>
+                <div class="badge-item">
+                    <strong>Detail</strong>
+                    <span>Fokus Jahitan</span>
+                </div>
+                <div class="badge-item">
+                    <strong>Nyaman</strong>
+                    <span>Untuk Anda</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan Kami -->
+    <section id="layanan">
+        <div class="section-header">
+            <span>Apa yang Bisa Kami Bantu</span>
+            <h3>Layanan Jahit Kami</h3>
+            <p class="section-subtitle">Temukan layanan yang sesuai dengan kebutuhan pakaian Anda. Detail pengerjaan dapat didiskusikan saat konsultasi.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div>
+                    <span class="service-num">01 / PENJAHITAN</span>
+                    <h4>Jahit Pakaian</h4>
+                    <p>Diskusikan model, bahan, dan detail pakaian impian Anda untuk diwujudkan dengan potongan presisi.</p>
+                </div>
+                <button class="service-link" onclick="selectService('Jahit Pakaian')">Diskusikan kebutuhan &rarr;</button>
+            </div>
+
+            <div class="service-card">
+                <div>
+                    <span class="service-num">02 / PENYESUAIAN</span>
+                    <h4>Permak Pakaian</h4>
+                    <p>Penyesuaian ukuran, perbaikan jahitan, atau ubahsuai pakaian agar lebih pas dan nyaman dikenakan.</p>
+                </div>
+                <button class="service-link" onclick="selectService('Permak Pakaian')">Diskusikan kebutuhan &rarr;</button>
+            </div>
+
+            <div class="service-card">
+                <div>
+                    <span class="service-num">03 / KONSULTASI</span>
+                    <h4>Konsultasi Jahitan</h4>
+                    <p>Ceritakan ide atau kebutuhan busana Anda untuk mendiskusikan pilihan bahan dan teknik pengerjaan terbaik.</p>
+                </div>
+                <button class="service-link" onclick="selectService('Konsultasi Jahitan')">Mulai konsultasi &rarr;</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri Hasil Jahitan -->
+    <section id="galeri" class="gallery-section">
+        <div class="section-header">
+            <span>Inspirasi & Detail</span>
+            <h3>Hasil Jahitan</h3>
+            <p class="section-subtitle">Galeri visual sebagai referensi suasana, detail kain, dan proses penjahitan.</p>
+        </div>
+
+        <div class="gallery-grid">
+            <!-- Foto 1: Detail Jas -->
+            <div class="gallery-item">
